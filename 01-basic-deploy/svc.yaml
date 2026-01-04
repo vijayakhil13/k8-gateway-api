@@ -13,3 +13,4 @@ spec:
       targetPort: 3000
   selector:
     app: backend
+    version: v1
